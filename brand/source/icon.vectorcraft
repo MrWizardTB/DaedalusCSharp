@@ -5,7 +5,7 @@
   "pdfCompatible": true,
   "pdf": {
     "mime": "application/pdf",
-    "data": "JVBERi0xLjcKJYCAgIAKCjEgMCBvYmoKPDwvVHlwZS9QYWdlcy9Db3VudCAxL0tpZHNbNSAwIFJdPj4KZW5kb2JqCjIgMCBvYmoKPDwvVHlwZS9FeHRHU3RhdGUvY2EgMC4zNS9DQSAwLjM1Pj4KZW5kb2JqCjMgMCBvYmoKPDwvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VDL0ltYWdlQl0+PgplbmRvYmoKNCAwIG9iago8PC9Qcm9jU2V0Wy9QREYvVGV4dC9JbWFnZUMvSW1hZ2VCXS9FeHRHU3RhdGU8PC9nMCAyIDAgUj4+L1hPYmplY3Q8PC94MCA3IDAgUj4+Pj4KZW5kb2JqCjUgMCBvYmoKPDwvVHlwZS9QYWdlL1Jlc291cmNlcyA0IDAgUi9NZWRpYUJveFswIDAgMTAyNCAxMDI0XS9CbGVlZEJveFswIDAgMTAyNCAxMDI0XS9UcmltQm94WzAgMCAxMDI0IDEwMjRdL1BhcmVudCAxIDAgUi9Db250ZW50cyA2IDAgUj4+CmVuZG9iago2IDAgb2JqCjw8L0xlbmd0aCAzMjgvRmlsdGVyL0ZsYXRlRGVjb2RlPj4Kc3RyZWFtCnicdZJBTsQwDEX3PYUvgMd27MTZI7EGjhCJsugIzbCA46M0mbRlYNO+7/zvuGkuwEBA8FBfTKJQzkDIYppJgJCCSVauKInMXQyuM4goEJzBqaYXyBIwMfutCxOhuAvHpqu/NKyRpeFIDRiONsuaW3G5a0n7TWukAK3+ZR1iZx7Y1gnK9D69Tc/T5TQTzJ+nb4LHj6r/Po3MIYkZELquZxBqUZlTNHh5AkuYVdwifIGYo0GKhgbnrtpzAWMZHE2QSOUQCIkxZ3PpugZK5xEYsHkaFQjOGMUt9cqyq2zUBjloVyQS1l01qmBIrKAhY87Jw1Zqc21yxDc6eIcooDFiCsK2FZfp9f+zj0bZSYFQXda7uP8N1xk05X4K586aFckoHWi4GhUwyZg1h9uS6iHadPvQzrfABsPTqNzle+9fW9Wm7Qb+APK1sHAKZW5kc3RyZWFtCmVuZG9iago3IDAgb2JqCjw8L0xlbmd0aCAxMzMvVHlwZS9YT2JqZWN0L1N1YnR5cGUvRm9ybS9GaWx0ZXIvRmxhdGVEZWNvZGUvUmVzb3VyY2VzIDMgMCBSL0JCb3hbNjkgNjkgOTU1IDk1NV0vR3JvdXA8PC9UeXBlL0dyb3VwL1MvVHJhbnNwYXJlbmN5L0kgdHJ1ZS9DUy9EZXZpY2VSR0I+Pj4+CnN0cmVhbQp4nF2MMRLCMAwEe7/iPoBHkmVLeQE18AQ3KZwiFd9nZCBhqG4l3WoHg0C4RDCJom+gvHAxqRWUXY2qe4mlMluruF/R8IQowQQbzDVgwK1l8+IxLVXAalm4cZtT9PukEMakwzjge4/s0wkaf7/sR7W30AOiPwLO+kmfuwl6WtMj3V7nsDHuCmVuZHN0cmVhbQplbmRvYmoKOCAwIG9iago8PC9UaXRsZShVbnRpdGxlZC0xKS9DcmVhdG9yKFZlY3RvckNyYWZ0KS9Qcm9kdWNlcihWZWN0b3JDcmFmdCkvTW9kRGF0ZShEOjIwMjYxMTI5MTcwNTI2WikvQ3JlYXRpb25EYXRlKEQ6MjAyNjExMjkxNzA1MjZaKT4+CmVuZG9iago5IDAgb2JqCjw8L0xlbmd0aCAxMDYwL1R5cGUvTWV0YWRhdGEvU3VidHlwZS9YTUw+PgpzdHJlYW0KPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz48eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJ4bXAtd3JpdGVyIj48cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiAgeG1sbnM6eG1wVFBnPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvdC9wZy8iICB4bWxuczpwZGY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGRmLzEuMy8iID48ZGM6dGl0bGU+PHJkZjpBbHQ+PHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ij5VbnRpdGxlZC0xPC9yZGY6bGk+PC9yZGY6QWx0PjwvZGM6dGl0bGU+PHhtcDpDcmVhdG9yVG9vbD5WZWN0b3JDcmFmdDwveG1wOkNyZWF0b3JUb29sPjxwZGY6UHJvZHVjZXI+VmVjdG9yQ3JhZnQ8L3BkZjpQcm9kdWNlcj48eG1wOk1vZGlmeURhdGU+MjAyNi0xMS0yOVQxNzowNToyNiswMDowMDwveG1wOk1vZGlmeURhdGU+PHhtcDpDcmVhdGVEYXRlPjIwMjYtMTEtMjlUMTc6MDU6MjYrMDA6MDA8L3htcDpDcmVhdGVEYXRlPjx4bXBUUGc6TlBhZ2VzPjE8L3htcFRQZzpOUGFnZXM+PGRjOmZvcm1hdD5hcHBsaWNhdGlvbi9wZGY8L2RjOmZvcm1hdD48eG1wTU06SW5zdGFuY2VJRD5QT0dpMVlGZU53WTVUbkRyL29IMkZRPT08L3htcE1NOkluc3RhbmNlSUQ+PHhtcE1NOkRvY3VtZW50SUQ+UE9HaTFZRmVOd1k1VG5Eci9vSDJGUT09PC94bXBNTTpEb2N1bWVudElEPjx4bXBNTTpSZW5kaXRpb25DbGFzcz5kZWZhdWx0PC94bXBNTTpSZW5kaXRpb25DbGFzcz48cGRmOlBERlZlcnNpb24+MS43PC9wZGY6UERGVmVyc2lvbj48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+PD94cGFja2V0IGVuZD0iciI/PgplbmRzdHJlYW0KZW5kb2JqCjEwIDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAxIDAgUi9NZXRhZGF0YSA5IDAgUj4+CmVuZG9iagp4cmVmCjAgMTEKMDAwMDAwMDAwMCA2NTUzNSBmDQowMDAwMDAwMDE2IDAwMDAwIG4NCjAwMDAwMDAwNjcgMDAwMDAgbg0KMDAwMDAwMDExOCAwMDAwMCBuDQowMDAwMDAwMTcxIDAwMDAwIG4NCjAwMDAwMDAyNjggMDAwMDAgbg0KMDAwMDAwMDQxMyAwMDAwMCBuDQowMDAwMDAwODA5IDAwMDAwIG4NCjAwMDAwMDExMjggMDAwMDAgbg0KMDAwMDAwMTI2OCAwMDAwMCBuDQowMDAwMDAyNDA0IDAwMDAwIG4NCnRyYWlsZXIKPDwvU2l6ZSAxMS9Sb290IDEwIDAgUi9JbmZvIDggMCBSL0lEWyhQT0dpMVlGZU53WTVUbkRyL29IMkZRPT0pKFBPR2kxWUZlTndZNVRuRHIvb0gyRlE9PSldPj4Kc3RhcnR4cmVmCjI0NjUKJSVFT0Y="
+    "data": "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KFZlY3RvckNyYWZ0KS9Qcm9kdWNlcihWZWN0b3JDcmFmdCkvTW9kRGF0ZShEOjIwMjYxMjA1MTYyNDQ3WikvQ3JlYXRpb25EYXRlKEQ6MjAyNjEyMDUxNjI0NDdaKT4+CmVuZG9iago5IDAgb2JqCjw8L0xlbmd0aCAxMDYwL1R5cGUvTWV0YWRhdGEvU3VidHlwZS9YTUw+PgpzdHJlYW0KPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz48eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJ4bXAtd3JpdGVyIj48cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiAgeG1sbnM6eG1wVFBnPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvdC9wZy8iICB4bWxuczpwZGY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGRmLzEuMy8iID48ZGM6dGl0bGU+PHJkZjpBbHQ+PHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ij5VbnRpdGxlZC0xPC9yZGY6bGk+PC9yZGY6QWx0PjwvZGM6dGl0bGU+PHhtcDpDcmVhdG9yVG9vbD5WZWN0b3JDcmFmdDwveG1wOkNyZWF0b3JUb29sPjxwZGY6UHJvZHVjZXI+VmVjdG9yQ3JhZnQ8L3BkZjpQcm9kdWNlcj48eG1wOk1vZGlmeURhdGU+MjAyNi0xMi0wNVQxNjoyNDo0NyswMDowMDwveG1wOk1vZGlmeURhdGU+PHhtcDpDcmVhdGVEYXRlPjIwMjYtMTItMDVUMTY6MjQ6NDcrMDA6MDA8L3htcDpDcmVhdGVEYXRlPjx4bXBUUGc6TlBhZ2VzPjE8L3htcFRQZzpOUGFnZXM+PGRjOmZvcm1hdD5hcHBsaWNhdGlvbi9wZGY8L2RjOmZvcm1hdD48eG1wTU06SW5zdGFuY2VJRD5ONDdpakl2R29Od1ZDYU82NURJREhBPT08L3htcE1NOkluc3RhbmNlSUQ+PHhtcE1NOkRvY3VtZW50SUQ+TjQ3aWpJdkdvTndWQ2FPNjVESURIQT09PC94bXBNTTpEb2N1bWVudElEPjx4bXBNTTpSZW5kaXRpb25DbGFzcz5kZWZhdWx0PC94bXBNTTpSZW5kaXRpb25DbGFzcz48cGRmOlBERlZlcnNpb24+MS43PC9wZGY6UERGVmVyc2lvbj48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+PD94cGFja2V0IGVuZD0iciI/PgplbmRzdHJlYW0KZW5kb2JqCjEwIDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAxIDAgUi9NZXRhZGF0YSA5IDAgUj4+CmVuZG9iagp4cmVmCjAgMTEKMDAwMDAwMDAwMCA2NTUzNSBmDQowMDAwMDAwMDE2IDAwMDAwIG4NCjAwMDAwMDAwNjcgMDAwMDAgbg0KMDAwMDAwMDExOCAwMDAwMCBuDQowMDAwMDAwMTcxIDAwMDAwIG4NCjAwMDAwMDAyNjggMDAwMDAgbg0KMDAwMDAwMDQxMyAwMDAwMCBuDQowMDAwMDAxNDQ1IDAwMDAwIG4NCjAwMDAwMDE3NjQgMDAwMDAgbg0KMDAwMDAwMTkwNCAwMDAwMCBuDQowMDAwMDAzMDQwIDAwMDAwIG4NCnRyYWlsZXIKPDwvU2l6ZSAxMS9Sb290IDEwIDAgUi9JbmZvIDggMCBSL0lEWyhONDdpakl2R29Od1ZDYU82NURJREhBPT0pKE40N2lqSXZHb053VkNhTzY1RElESEE9PSldPj4Kc3RhcnR4cmVmCjMxMDEKJSVFT0Y="
   },
   "document": {
     "version": 3,
@@ -565,6 +565,847 @@
                     479.5
                   ]
                 }
+              }
+            },
+            {
+              "id": 6,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.1254902,
+                        "g": 0.03529412,
+                        "b": 0.27058825
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            788.0,
+                            732.0
+                          ],
+                          "in": [
+                            715.650697772166,
+                            732.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            863.0,
+                            732.0
+                          ],
+                          "out": [
+                            935.349302227834,
+                            732.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            994.0,
+                            863.0
+                          ],
+                          "in": [
+                            994.0,
+                            790.650697772166
+                          ]
+                        },
+                        {
+                          "p": [
+                            994.0,
+                            863.0
+                          ],
+                          "out": [
+                            994.0,
+                            935.349302227834
+                          ]
+                        },
+                        {
+                          "p": [
+                            863.0,
+                            994.0
+                          ],
+                          "in": [
+                            935.349302227834,
+                            994.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            788.0,
+                            994.0
+                          ],
+                          "out": [
+                            715.650697772166,
+                            994.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            657.0,
+                            863.0
+                          ],
+                          "in": [
+                            657.0,
+                            935.349302227834
+                          ]
+                        },
+                        {
+                          "p": [
+                            657.0,
+                            863.0
+                          ],
+                          "out": [
+                            657.0,
+                            790.650697772166
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 337.0,
+                  "h": 262.0,
+                  "radii": [
+                    131.0,
+                    131.0,
+                    131.0,
+                    131.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    657.0,
+                    732.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 7,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6509804,
+                        "g": 0.48235294,
+                        "b": 0.84705883
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            788.0,
+                            758.0
+                          ],
+                          "in": [
+                            730.0101012677667,
+                            758.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            863.0,
+                            758.0
+                          ],
+                          "out": [
+                            920.9898987322333,
+                            758.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            968.0,
+                            863.0
+                          ],
+                          "in": [
+                            968.0,
+                            805.0101012677667
+                          ]
+                        },
+                        {
+                          "p": [
+                            968.0,
+                            863.0
+                          ],
+                          "out": [
+                            968.0,
+                            920.9898987322333
+                          ]
+                        },
+                        {
+                          "p": [
+                            863.0,
+                            968.0
+                          ],
+                          "in": [
+                            920.9898987322333,
+                            968.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            788.0,
+                            968.0
+                          ],
+                          "out": [
+                            730.0101012677667,
+                            968.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            683.0,
+                            863.0
+                          ],
+                          "in": [
+                            683.0,
+                            920.9898987322333
+                          ]
+                        },
+                        {
+                          "p": [
+                            683.0,
+                            863.0
+                          ],
+                          "out": [
+                            683.0,
+                            805.0101012677667
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 285.0,
+                  "h": 210.0,
+                  "radii": [
+                    105.0,
+                    105.0,
+                    105.0,
+                    105.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    683.0,
+                    758.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 13,
+              "kind": {
+                "type": "group",
+                "children": [
+                  {
+                    "id": 9,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 0.1254902,
+                              "g": 0.03529412,
+                              "b": 0.27058825
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  788.225,
+                                  827.3
+                                ],
+                                "in": [
+                                  792.125,
+                                  827.3
+                                ],
+                                "out": [
+                                  779.525,
+                                  827.3
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  768.275,
+                                  837.05
+                                ],
+                                "in": [
+                                  772.875,
+                                  830.55
+                                ],
+                                "out": [
+                                  763.675,
+                                  843.55
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  761.375,
+                                  863.75
+                                ],
+                                "in": [
+                                  761.375,
+                                  852.45
+                                ],
+                                "out": [
+                                  761.375,
+                                  875.15
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  767.75,
+                                  890.225
+                                ],
+                                "in": [
+                                  763.5,
+                                  883.975
+                                ],
+                                "out": [
+                                  772.0,
+                                  896.475
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  788.225,
+                                  899.6
+                                ],
+                                "in": [
+                                  778.825,
+                                  899.6
+                                ],
+                                "out": [
+                                  792.625,
+                                  899.6
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  801.35,
+                                  898.1
+                                ],
+                                "in": [
+                                  797.0,
+                                  899.1
+                                ],
+                                "out": [
+                                  805.7,
+                                  897.1
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  815.525,
+                                  893.9
+                                ],
+                                "in": [
+                                  810.425,
+                                  895.7
+                                ]
+                              },
+                              {
+                                "p": [
+                                  815.525,
+                                  912.95
+                                ],
+                                "out": [
+                                  810.825,
+                                  914.85
+                                ]
+                              },
+                              {
+                                "p": [
+                                  801.575,
+                                  917.15
+                                ],
+                                "in": [
+                                  806.175,
+                                  916.25
+                                ],
+                                "out": [
+                                  796.975,
+                                  918.05
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  786.125,
+                                  918.5
+                                ],
+                                "in": [
+                                  791.825,
+                                  918.5
+                                ],
+                                "out": [
+                                  775.125,
+                                  918.5
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  758.9,
+                                  911.675
+                                ],
+                                "in": [
+                                  766.05,
+                                  916.225
+                                ],
+                                "out": [
+                                  751.75,
+                                  907.125
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  743.075,
+                                  892.475
+                                ],
+                                "in": [
+                                  746.475,
+                                  900.725
+                                ],
+                                "out": [
+                                  739.675,
+                                  884.225
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  737.975,
+                                  863.6
+                                ],
+                                "in": [
+                                  737.975,
+                                  874.6
+                                ],
+                                "out": [
+                                  737.975,
+                                  852.8
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  743.825,
+                                  834.95
+                                ],
+                                "in": [
+                                  739.925,
+                                  843.25
+                                ],
+                                "out": [
+                                  747.725,
+                                  826.65
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  760.85,
+                                  815.45
+                                ],
+                                "in": [
+                                  753.4,
+                                  820.15
+                                ],
+                                "out": [
+                                  768.3,
+                                  810.75
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  788.225,
+                                  808.4
+                                ],
+                                "in": [
+                                  777.425,
+                                  808.4
+                                ],
+                                "out": [
+                                  793.525,
+                                  808.4
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  804.2,
+                                  810.425
+                                ],
+                                "in": [
+                                  798.85,
+                                  809.075
+                                ],
+                                "out": [
+                                  809.55,
+                                  811.775
+                                ],
+                                "kind": "Smooth"
+                              },
+                              {
+                                "p": [
+                                  819.575,
+                                  815.9
+                                ],
+                                "in": [
+                                  814.675,
+                                  813.6
+                                ]
+                              },
+                              {
+                                "p": [
+                                  812.225,
+                                  834.35
+                                ],
+                                "out": [
+                                  808.225,
+                                  832.45
+                                ]
+                              },
+                              {
+                                "p": [
+                                  800.15,
+                                  829.4
+                                ],
+                                "in": [
+                                  804.2,
+                                  830.8
+                                ],
+                                "out": [
+                                  796.1,
+                                  828.0
+                                ],
+                                "kind": "Smooth"
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 10,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 0.1254902,
+                              "g": 0.03529412,
+                              "b": 0.27058825
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "compound",
+                      "children": [
+                        {
+                          "id": 11,
+                          "kind": {
+                            "type": "path",
+                            "path": {
+                              "subpaths": [
+                                {
+                                  "anchors": [
+                                    {
+                                      "p": [
+                                        898.025,
+                                        855.2
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        894.575,
+                                        872.15
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        913.475,
+                                        872.15
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        913.475,
+                                        887.3
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        891.725,
+                                        887.3
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        886.025,
+                                        917.0
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        869.975,
+                                        917.0
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        875.675,
+                                        887.3
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        861.425,
+                                        887.3
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        855.875,
+                                        917.0
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        840.125,
+                                        917.0
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        845.525,
+                                        887.3
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        828.125,
+                                        887.3
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        828.125,
+                                        872.15
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        848.375,
+                                        872.15
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        851.825,
+                                        855.2
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        833.375,
+                                        855.2
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        833.375,
+                                        839.9
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        854.525,
+                                        839.9
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        860.225,
+                                        810.05
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        876.275,
+                                        810.05
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        870.575,
+                                        839.9
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        885.125,
+                                        839.9
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        890.825,
+                                        810.05
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        906.575,
+                                        810.05
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        900.875,
+                                        839.9
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        918.425,
+                                        839.9
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        918.425,
+                                        855.2
+                                      ]
+                                    }
+                                  ],
+                                  "closed": true
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "id": 12,
+                          "kind": {
+                            "type": "path",
+                            "path": {
+                              "subpaths": [
+                                {
+                                  "anchors": [
+                                    {
+                                      "p": [
+                                        864.275,
+                                        872.15
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        878.675,
+                                        872.15
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        882.125,
+                                        855.2
+                                      ]
+                                    },
+                                    {
+                                      "p": [
+                                        867.725,
+                                        855.2
+                                      ]
+                                    }
+                                  ],
+                                  "closed": true
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ],
+                      "rule": "NonZero"
+                    }
+                  }
+                ],
+                "clip": false
               }
             }
           ]
@@ -1503,7 +2344,7 @@
     },
     "raster_effects_ppi": 72.0,
     "images": {},
-    "next_id": 6,
+    "next_id": 14,
     "metadata": {
       "author": "",
       "authorTitle": "",
@@ -1513,7 +2354,7 @@
       "copyrightStatus": "unknown",
       "copyrightNotice": "",
       "copyrightUrl": "",
-      "created": 1795971926,
+      "created": 1796487887,
       "modified": null
     }
   },
